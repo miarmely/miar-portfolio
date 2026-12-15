@@ -1,21 +1,55 @@
-# Miar Portfolio
 
-Standalone React + TypeScript + Vite portfolio. No backend, database or external image services.
+# Miarmely — Personal Portfolio
 
-## Run
+My personal engineering portfolio, showcasing my professional experience, technical expertise, engineering projects, and personal products.
 
-```sh
+🌐 **Live Website:** https://mertakdemir.com
+
+## Technologies
+
+- React.js
+- TypeScript
+- Vite
+- CSS3
+- Docker
+- Nginx
+- Coolify
+
+## Features
+
+- Modern, responsive user interface
+- Interactive animations and visual effects
+- Professional project showcase
+- Technical expertise and academic achievements
+- Mobile-friendly navigation
+- Static frontend architecture
+- Docker-based deployment
+
+## Local Development
+
+```bash
 npm install
 npm run dev
 ```
 
-## Production
+## Production Build
 
-```sh
+```bash
 npm run build
-npm run preview
 ```
 
-Deploy the `dist/` folder to any static web host. The site assumes deployment at the domain root. For Nginx, serve `dist` as the document root with `index.html` as the index. Enable HTTPS on your host.
+## Docker Deployment
 
-Edit project descriptions and links in `src/main.tsx`, styling in `src/style.css`, and the portrait in `public/assets/avatar.webp`. Project artwork is abstract CSS illustration, not screenshots. Confirm contact details and project status before publishing. No analytics or tracking included.
+```bash
+docker compose up -d --build
+```
+
+The application is designed for deployment through Coolify using Docker and Nginx, without requiring a backend or database.
+
+## Author
+
+**Mert Akdemir — Software Engineer**
+
+- Website: https://mertakdemir.com
+- GitHub: https://github.com/miarmely
+- Email: mert.akdemir.info@gmail.com
