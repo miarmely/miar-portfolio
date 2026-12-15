@@ -108,7 +108,8 @@ function App() {
     <header>
       <nav className="shell nav">
         <a className="brand" href="#home">
-          <span className="mark">M<span>.</span></span>
+          <img src="/favicon.png" width="50" height="50" />
+
           <span>
             MIARMELY
             {/* <span className="muted"> / ENGINEERING</span> */}
